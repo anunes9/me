@@ -6,7 +6,7 @@ import { aiWork } from '../data/profile';
   <h2 class="label">AI-first work</h2>
   <h3>{aiWork.title}</h3>
   <p class="intro">{aiWork.intro}</p>
-  <ul class="ai-grid">
+  <ul class="ai-grid" style={`--items: ${aiWork.items.length}`}>
     {aiWork.items.map((item) => (
       <li><strong>{item.title}</strong><span>{item.line}</span></li>
     ))}
@@ -46,10 +46,17 @@ import { aiWork } from '../data/profile';
     .ai-grid {
       grid-template-columns: repeat(2, 1fr);
     }
+    /* An odd count leaves one tile alone on the last row: let it fill the row. */
+    li:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
   }
   @media (min-width: 1024px) {
     .ai-grid {
-      grid-template-columns: repeat(4, 1fr);
+      grid-template-columns: repeat(var(--items), 1fr);
+    }
+    li:last-child:nth-child(odd) {
+      grid-column: auto;
     }
   }
 </style>

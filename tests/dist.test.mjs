@@ -38,7 +38,7 @@ test('nav, hero and strip', () => {
 test('AI-first work, about and based in', () => {
   const html = readDist();
   assert.match(html, /<article id="work"[^>]*>\s*<h2 class="label"[^>]*>AI-first work<\/h2>\s*<h3[^>]*>Where AI sits in the product, not just the process<\/h3>/);
-  assert.equal((html.match(/<li[^>]*><strong[^>]*>/g) || []).length, 4);
+  assert.equal((html.match(/<li[^>]*><strong[^>]*>/g) || []).length, 5);
   assert.match(html, /<time id="lisbon-time"[^>]*>--:--<\/time>/);
   assert.match(html, /Europe\/Lisbon/);
   assert.match(html, /Off the clock: padel, music, cars, and long walks with the dog\./);
@@ -47,8 +47,9 @@ test('AI-first work, about and based in', () => {
 test('experience, toolbox and connect', () => {
   const html = readDist();
   assert.equal((html.match(/<li class="chip chip-hi"[^>]*>/g) || []).length, 5);
-  assert.equal((html.match(/<li class="chip"[^>]*>/g) || []).length, 11);
-  assert.match(html, /<p class="org"[^>]*>Runtime Revolution · Full Stack Developer until 2025<\/p>/);
+  assert.equal((html.match(/<li class="chip"[^>]*>/g) || []).length, 16);
+  assert.match(html, /<p class="role"[^>]*>Team Leader, Full Stack &amp; AI Developer<\/p>/);
+  assert.match(html, /AWS Certified Cloud Practitioner/);
   assert.match(html, /Bachelor(&#39;|')s degree in Information Technologies/);
   assert.ok(!/Full CV/.test(html));
   assert.match(html, /<button type="button" class="copy"[^>]*data-email="andrenunes\.work@gmail\.com"/);

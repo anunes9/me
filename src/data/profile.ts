@@ -118,20 +118,21 @@ export const nav: Nav = {
 export const hero: Hero = {
   headlineLead: 'From client idea to shipped product,',
   headlineAccent: 'with AI in the loop.',
-  lede: 'I sit between clients and engineers at Runtime Revolution: I help clients decide what to build, help my teams work out how, and still ship code myself.',
+  lede: 'I sit between clients and engineers at Runtime Revolution: I run discovery, estimates and sprint planning, lead developers and designers through delivery with AI coding agents, and still write code myself.',
   primary: startConversation,
   secondary: { label: 'See the work', href: '#work' },
-  byline: 'Team Leader at Runtime Revolution · Lisbon, Portugal',
+  byline: 'Team Lead & Project Manager at Runtime Revolution · Lisbon, Portugal',
 };
 
 export const careerStart = 2018;
 
 export const aiWork: AiWork = {
   title: 'Where AI sits in the product, not just the process',
-  intro: 'Four things shipped with clients recently. Names left out, the work speaks.',
+  intro: 'Five things shipped with clients, built on GPT and Anthropic models. Names left out, the work speaks.',
   items: [
-    { title: 'Deal parsing from partner sites', line: 'Parses partner websites for live deals so users get a better offer than the one on the page.' },
+    { title: 'Deal scraping from partner sites', line: 'Scrapes partner websites for live deals so users get a better offer than the one on the page.' },
     { title: 'Interactive prompts in travel articles', line: 'Interactive prompts inside travel articles that engage readers and turn them into travel leads.' },
+    { title: 'Writing help for editors', line: 'Writing assistance built in for the editors who publish the content.' },
     { title: 'Image scan to marketplace listing', line: 'Scans an image for items and publishes them straight into a marketplace.' },
     { title: 'Negotiation agent for the marketplace', line: "Negotiates marketplace items on the user's behalf." },
   ],
@@ -139,13 +140,13 @@ export const aiWork: AiWork = {
 
 export const about: About = {
   title: "Hi, I'm André. A developer from Lisbon who likes to know how things are made and why.",
-  body: 'I started mobile, learned the backend because the project needed it, and grew into leading teams. These days I sit between clients and engineers, and I like it there: close enough to the idea to shape it, close enough to the code to ship it. AI tooling is in hand from the first sketch, on every project.',
+  body: 'I started mobile, learned the backend because the project needed it, and grew into leading teams and running projects. These days I sit between clients and engineers, and I like it there: close enough to the idea to shape it, close enough to the code to ship it. AI tooling is in hand from the first sketch, on every project.',
   aside: 'Off the clock: padel, music, cars, and long walks with the dog.',
 };
 
 export const basedIn: BasedIn = {
   title: 'Oeiras, Lisbon',
-  body: 'Same time zone as London, all year. Overlaps nicely with most of Europe, mornings with the US east coast.',
+  body: 'Same time zone as London, all year. Overlaps nicely with most of Europe, mornings with the US east coast. Portuguese native, fluent English.',
   clockLabel: 'Lisbon time',
   timeZone: 'Europe/Lisbon',
 };
@@ -153,22 +154,26 @@ export const basedIn: BasedIn = {
 export const experience: ExperienceEntry[] = [
   {
     period: '2023 → now',
-    role: 'Team Leader, AI-first projects',
+    role: 'Team Leader, Full Stack & AI Developer',
     org: 'Runtime Revolution',
-    sub: 'Full Stack Developer until 2025',
-    note: 'Back for a second stint: first rebuilding the core of a travel and promotions product, now leading teams on client projects built with AI tooling from day one.',
+    note: "The client's main contact from discovery to estimates and proposals, then delivery: sprint planning, issue tracking, client and team meetings. Led several startup MVPs, and three developers and a QA tester through a travel platform's CMS migration, a new luxury travel site and a move off AWS. Also on the company's AI tooling team, training colleagues to plan the work and let AI agents implement it.",
   },
   {
     period: '2022 → 2023',
     role: 'Full Stack Developer',
     org: 'Volkswagen Digital Solutions',
-    note: 'XP, pairing and TDD every day. Vehicle production tracking, contract generation and e-signing, and an electric-vehicle proof of concept from inception to build.',
+    note: 'An innovation team testing new ideas and building features for ongoing projects, with daily pairing and TDD. A unified contract system with one digital signing flow, and a proof of concept for an EV owners\' community.',
   },
   {
     period: '2018 → 2022',
     role: 'Full Stack & Mobile Developer',
     org: 'Runtime Revolution',
-    note: 'Built a healthcare records app from scratch in React Native, then its web app and Rails API. Later lead developer and team manager on a sports app.',
+    note: 'Built a healthcare records app from scratch in React Native, then its web app and Rails API. Later lead developer and team manager on a connected rowing fitness app, with video and hardware integration.',
+  },
+  {
+    period: '2023',
+    role: 'AWS Certified Cloud Practitioner',
+    org: 'Amazon Web Services',
   },
   {
     period: '2018',
@@ -179,8 +184,8 @@ export const experience: ExperienceEntry[] = [
 
 export const toolbox: Toolbox = {
   title: 'What I reach for',
-  highlighted: ['TypeScript', 'React', 'React Native', 'Ruby on Rails', 'Claude Code'],
-  plain: ['Node.js', 'PostgreSQL', 'AWS', 'Lambda', 'Redis', 'Kafka', 'ElasticSearch', 'TDD', 'Pair programming', 'AI-first delivery', 'Team leadership'],
+  highlighted: ['Claude Code', 'TypeScript', 'React', 'React Native', 'Ruby on Rails'],
+  plain: ['Cursor', 'JavaScript', 'Node.js', 'SQL', 'MongoDB', 'Redis', 'ElasticSearch', 'AWS', 'S3', 'Railway', 'Vercel', 'Cloudflare', 'TDD', 'Pair programming', 'AI-first delivery', 'Team leadership'],
 };
 
 export const connect: Connect = {
@@ -217,8 +222,8 @@ export const band: Band = {
 };
 
 export const meta: Meta = {
-  title: 'André Nunes — Team Leader, AI-first projects',
-  description: 'Team Leader at Runtime Revolution in Lisbon. From client idea to shipped product, with AI in the loop.',
+  title: 'André Nunes — Team Lead & Project Manager, AI-first development',
+  description: 'Team lead and project manager at Runtime Revolution in Lisbon. From client idea to shipped product, with AI in the loop.',
   footerRight: 'Built with care in Lisbon',
   name: 'André Nunes',
 };
